@@ -292,7 +292,7 @@ export function AboutSchools() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-5 md:grid-cols-2">
+        <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2">
           {panels.map((p, i) => (
             <Reveal key={p.name} delay={i * 120}>
               <Link
@@ -307,7 +307,7 @@ export function AboutSchools() {
                 />
                 {/* The logo, large, on a soft glow in the school's colour. */}
                 <div
-                  className="relative grid aspect-[4/3] place-items-center px-10 py-12 sm:px-16"
+                  className="relative grid aspect-[4/3] grid-cols-1 place-items-center px-10 py-12 sm:px-16"
                   style={{
                     backgroundImage: `radial-gradient(60% 55% at 50% 50%, ${p.glow}, transparent 70%)`,
                   }}

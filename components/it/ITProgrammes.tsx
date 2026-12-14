@@ -150,7 +150,7 @@ export function ITProgrammes() {
         <div className="story:mt-[5vh] story:flex-1 story:min-h-0 mt-12 flex items-stretch">
           <ol
             data-track
-            className="story:flex story:w-max story:gap-14 story:px-0 story:h-full mx-auto grid w-full max-w-[90rem] gap-4 px-5 will-change-transform sm:px-10 lg:px-16"
+            className="story:flex story:w-max story:gap-14 story:px-0 story:h-full mx-auto grid w-full max-w-[90rem] grid-cols-1 gap-4 px-5 will-change-transform sm:px-10 lg:px-16"
           >
             {cards.map(({ course, track }, i) => (
               <li
