@@ -39,7 +39,7 @@ export default function PlacementsRoute() {
       </PageHeader>
 
       <Section index="01" bleed heading={placementsPage.recentHeading}>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {records.map((record) => (
             <li key={record.name} className="border-line rounded-2xl border p-5">
               <p className="font-medium">{record.name}</p>
@@ -51,7 +51,7 @@ export default function PlacementsRoute() {
       </Section>
 
       <Section index="02" heading="Placement stories">
-        <ul className="grid gap-6 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           {testimonials.map((testimonial) => (
             <li key={testimonial.name} className="border-line bg-raised/40 rounded-2xl border p-7">
               <blockquote className="leading-relaxed">&ldquo;{testimonial.quote}&rdquo;</blockquote>

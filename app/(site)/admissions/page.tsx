@@ -69,7 +69,7 @@ export default function AdmissionsRoute() {
 
       {/* The process */}
       <section aria-labelledby="process-title" className={`${edPx} py-24 sm:py-32`}>
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <EditorialHeading
             id="process-title"
             kicker="The process"
@@ -85,7 +85,7 @@ export default function AdmissionsRoute() {
         aria-labelledby="eligibility-title"
         className={`bg-[#E7E7E4] ${edPx} py-24 sm:py-32`}
       >
-        <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
             <p className={edKicker}>Who can apply</p>
             <h2 id="eligibility-title" className={`${edH2} mt-4`}>
@@ -125,7 +125,7 @@ export default function AdmissionsRoute() {
 
       {/* Dates */}
       <section aria-labelledby="dates-title" className={`${edPx} py-24 sm:py-32`}>
-        <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <p className={edKicker} id="dates-title">
             {dates.heading}
           </p>

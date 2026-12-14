@@ -95,10 +95,10 @@ export function StoryCareers({
           {careers.body}
         </p>
 
-        <div className="mt-14 grid gap-10 border-t border-white/15 pt-10 lg:grid-cols-[1fr_auto] lg:gap-20">
+        <div className="mt-14 grid grid-cols-1 gap-10 border-t border-white/15 pt-10 lg:grid-cols-[1fr_auto] lg:gap-20">
           <div>
             <Label className="text-white/55">Roles our courses train for</Label>
-            <ul className="mt-5 grid gap-x-10 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-5 grid grid-cols-1 gap-x-10 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
               {roles.map((role) => (
                 <li key={role} className="flex items-baseline gap-3 text-[0.9375rem] text-white/90">
                   <span aria-hidden className="bg-story h-1 w-1 shrink-0 translate-y-[-0.2em]" />

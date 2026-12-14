@@ -60,7 +60,7 @@ export function AviationCourse({ course }: { course: Course }) {
             <div className="from-ink absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t to-transparent" />
           </div>
         )}
-        <div className="mx-auto grid max-w-[90rem] gap-10 px-5 pt-28 pb-14 sm:px-10 sm:pt-32 lg:h-[calc(100svh-8.25rem)] lg:min-h-[34rem] lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-16 lg:pt-[calc(72px+5vh)] lg:pb-[5vh]">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-10 px-5 pt-28 pb-14 sm:px-10 sm:pt-32 lg:h-[calc(100svh-8.25rem)] lg:min-h-[34rem] lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-16 lg:pt-[calc(72px+5vh)] lg:pb-[5vh]">
           <div className="flex flex-col justify-end">
             <div className="flex items-center gap-4 motion-safe:animate-[rise_0.9s_cubic-bezier(0.22,1,0.36,1)_both]">
               <SchoolLogo school="aviation" variant="mark" decorative className="-my-3 h-20" />
@@ -132,7 +132,7 @@ export function AviationCourse({ course }: { course: Course }) {
 
       {/* ── Overview: description + highlights, on paper ─────────────────── */}
       <section aria-labelledby="overview" className="bg-paper text-ink">
-        <div className="mx-auto grid max-w-[90rem] gap-14 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[1.25fr_1fr] lg:gap-20 lg:px-16">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-14 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[1.25fr_1fr] lg:gap-20 lg:px-16">
           <Reveal>
             <Label className="text-story">01 — The course</Label>
             <h2 id="overview" className="sr-only">
@@ -160,7 +160,7 @@ export function AviationCourse({ course }: { course: Course }) {
 
       {/* ── Flight plan: the syllabus, sticky heading + photograph ───────── */}
       <section aria-labelledby="syllabus">
-        <div className="mx-auto grid max-w-[90rem] gap-12 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-16">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-12 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-16">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <Label className="text-story-bright">02 — Flight plan</Label>
             <h2
@@ -230,7 +230,7 @@ export function AviationCourse({ course }: { course: Course }) {
             </ul>
           </Reveal>
           {course.employers.length > 0 && (
-            <Reveal delay={100} className="mt-14 grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
+            <Reveal delay={100} className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-[0.8fr_1.2fr]">
               <Label className="text-ink/55">Where you can work</Label>
               <p className="text-ink/75 text-lg leading-relaxed">{course.employers.join(" · ")}</p>
             </Reveal>
@@ -240,7 +240,7 @@ export function AviationCourse({ course }: { course: Course }) {
 
       {/* ── Practical details + questions ────────────────────────────────── */}
       <section aria-labelledby="details">
-        <div className="mx-auto grid max-w-[90rem] gap-16 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-16">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-16 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-16">
           <Reveal>
             <Label className="text-story-bright">04 — Before you join</Label>
             <h2
@@ -319,7 +319,7 @@ export function AviationCourse({ course }: { course: Course }) {
               Aviation overview →
             </Link>
           </div>
-          <ul className="mt-10 grid gap-5 md:grid-cols-3">
+          <ul className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
             {others.map((c) => {
               // Prefer the course's own supplied photograph (its hero backdrop).
               const pics = aviationCourseImages[c.slug];

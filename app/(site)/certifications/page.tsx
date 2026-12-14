@@ -115,7 +115,7 @@ export default function CertificationsRoute() {
           >
             Certifications
           </h1>
-          <div className="mt-8 grid gap-6 border-t border-[#171717]/15 pt-7 md:grid-cols-[1.1fr_0.9fr] md:gap-16 lg:mt-12">
+          <div className="mt-8 grid grid-cols-1 gap-6 border-t border-[#171717]/15 pt-7 md:grid-cols-[1.1fr_0.9fr] md:gap-16 lg:mt-12">
             <p className="font-display text-[clamp(1.5rem,2.8vw,2.6rem)] leading-[1.05] font-medium tracking-[-0.025em]">
               Recognising Skills. Celebrating Achievement.
             </p>
@@ -141,7 +141,7 @@ export default function CertificationsRoute() {
 
       {/* ── 3. Highlights ─────────────────────────────────────────────── */}
       <section aria-labelledby="highlights-title" className="px-4 py-24 sm:px-8 sm:py-32 lg:px-12">
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
             <p className="font-mono text-[0.6875rem] tracking-[0.2em] text-[#777777] uppercase">
               Certification highlights
@@ -175,7 +175,7 @@ export default function CertificationsRoute() {
         aria-labelledby="why-title"
         className="bg-[#E7E7E4] px-4 py-24 sm:px-8 sm:py-32 lg:px-12"
       >
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <p className="font-mono text-[0.6875rem] tracking-[0.2em] text-[#777777] uppercase">
               Why our certifications matter
@@ -193,7 +193,7 @@ export default function CertificationsRoute() {
           <ol className="border-t border-[#171717]/15">
             {reasons.map((r, i) => (
               <Reveal as="li" key={r.title} delay={i * 60}>
-                <div className="grid gap-3 border-b border-[#171717]/15 py-8 sm:grid-cols-[4rem_1fr] sm:gap-6">
+                <div className="grid grid-cols-1 gap-3 border-b border-[#171717]/15 py-8 sm:grid-cols-[4rem_1fr] sm:gap-6">
                   <span className="font-mono text-sm text-[#777777]">{pad(i + 1)}</span>
                   <div>
                     <h3 className="font-display text-[clamp(1.35rem,2.2vw,1.9rem)] leading-tight font-semibold tracking-[-0.02em]">

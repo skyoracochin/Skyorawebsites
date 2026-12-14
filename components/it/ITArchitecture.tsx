@@ -287,7 +287,7 @@ export function ITArchitecture() {
       <Texture />
       <div
         data-pin
-        className="story:h-[calc(100svh-72px)] story:py-[4vh] story:grid-cols-[minmax(17rem,0.34fr)_1fr] story:gap-12 mx-auto grid max-w-[90rem] gap-10 px-5 py-24 sm:px-10 sm:py-28 lg:px-16"
+        className="story:h-[calc(100svh-72px)] story:py-[4vh] story:grid-cols-[minmax(17rem,0.34fr)_1fr] story:gap-12 mx-auto grid max-w-[90rem] grid-cols-1 gap-10 px-5 py-24 sm:px-10 sm:py-28 lg:px-16"
       >
         {/* Left: title, then the readout for the active stage. */}
         <div className="story:justify-between flex flex-col">
@@ -418,7 +418,7 @@ export function ITArchitecture() {
         </div>
 
         {/* Without the scrubbed scene: every stage, in order. */}
-        <ol className="story:hidden grid gap-px border-t border-white/15 md:grid-cols-2">
+        <ol className="story:hidden grid grid-cols-1 gap-px border-t border-white/15 md:grid-cols-2">
           {steps.map((step, i) => (
             <li key={i} className="border-b border-white/15 py-7 md:pr-8">
               <StageText step={step} />

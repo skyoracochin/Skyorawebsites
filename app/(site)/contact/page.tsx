@@ -122,7 +122,7 @@ export default function ContactRoute() {
           aria-hidden
           className="absolute inset-0 -z-10 bg-[radial-gradient(70%_60%_at_70%_35%,transparent,rgba(8,9,11,0.55))]"
         />
-        <Container className="grid gap-12 pt-28 pb-16 sm:pt-32 lg:min-h-svh lg:grid-cols-[minmax(0,27rem)_minmax(0,1fr)] lg:items-center lg:gap-20 lg:pb-20">
+        <Container className="grid grid-cols-1 gap-12 pt-28 pb-16 sm:pt-32 lg:min-h-svh lg:grid-cols-[minmax(0,27rem)_minmax(0,1fr)] lg:items-center lg:gap-20 lg:pb-20">
           {/* Right on desktop, first on phones: the heading. */}
           <div className="lg:order-2">
             <h1
@@ -137,7 +137,7 @@ export default function ContactRoute() {
               {contactPage.lead} Aviation or IT — tell us where you want to go.
             </p>
 
-            <ul className="mt-12 grid max-w-2xl gap-8 border-t border-white/15 pt-8 sm:grid-cols-2">
+            <ul className="mt-12 grid max-w-2xl grid-cols-1 gap-8 border-t border-white/15 pt-8 sm:grid-cols-2">
               {promises.map((p) => (
                 <li key={p.title}>
                   <p className="flex items-center gap-3 font-semibold">
@@ -169,7 +169,7 @@ export default function ContactRoute() {
       {/* ── 2. Direct channels ────────────────────────────────────────── */}
       <section aria-label="Other ways to reach us" className="bg-ink text-white">
         <Container className="pb-20">
-          <ul className="grid border border-white/12 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="grid grid-cols-1 border border-white/12 sm:grid-cols-2 lg:grid-cols-4">
             {channels.map((c) => (
               <li
                 key={c.label}

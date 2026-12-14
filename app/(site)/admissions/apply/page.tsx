@@ -60,7 +60,7 @@ export default function ApplyRoute() {
       />
 
       <section aria-label="Application form" className={`${edPx} pb-24 sm:pb-32`}>
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,32rem)_1fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,32rem)_1fr] lg:gap-20">
           <div className="rounded-[1.75rem] bg-white p-6 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.35)] sm:p-9">
             <h2 className="font-display text-[clamp(1.6rem,2.4vw,2.1rem)] leading-tight font-semibold tracking-[-0.03em]">
               Your details
@@ -80,7 +80,7 @@ export default function ApplyRoute() {
               You do not need to decide before applying — counselling covers it.
             </p>
 
-            <div className="mt-12 grid gap-10 sm:grid-cols-2">
+            <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2">
               {schools.map((school) => (
                 <div key={school.name}>
                   <p className={edKicker}>

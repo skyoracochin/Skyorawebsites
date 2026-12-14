@@ -56,7 +56,7 @@ export function ITCourse({ course }: { course: Course }) {
           aria-hidden
           className="absolute inset-0 -z-10 bg-[radial-gradient(50%_60%_at_85%_30%,rgba(45,212,191,0.12),transparent_70%)]"
         />
-        <div className="mx-auto grid max-w-[90rem] gap-12 px-5 pt-28 pb-20 sm:px-10 sm:pt-32 lg:min-h-[86svh] lg:grid-cols-[1.25fr_0.75fr] lg:items-end lg:gap-16 lg:px-16 lg:pt-[calc(72px+8vh)] lg:pb-[8vh]">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-12 px-5 pt-28 pb-20 sm:px-10 sm:pt-32 lg:min-h-[86svh] lg:grid-cols-[1.25fr_0.75fr] lg:items-end lg:gap-16 lg:px-16 lg:pt-[calc(72px+8vh)] lg:pb-[8vh]">
           <div>
             <div className="flex items-center gap-4 motion-safe:animate-[rise_0.9s_cubic-bezier(0.22,1,0.36,1)_both]">
               <SchoolLogo school="coding" variant="mark" decorative className="h-11" />
@@ -136,7 +136,7 @@ export function ITCourse({ course }: { course: Course }) {
 
       {/* ── Overview ─────────────────────────────────────────────────────── */}
       <section aria-labelledby="overview" className="border-t border-white/12">
-        <div className="mx-auto grid max-w-[90rem] gap-14 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[1.25fr_1fr] lg:gap-20 lg:px-16">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-14 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[1.25fr_1fr] lg:gap-20 lg:px-16">
           <Reveal>
             <Label className="text-story-bright">01 — The course</Label>
             <h2 id="overview" className="sr-only">
@@ -191,7 +191,7 @@ export function ITCourse({ course }: { course: Course }) {
             </p>
           </Reveal>
 
-          <ol className="mt-14 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <ol className="mt-14 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {course.syllabus.map((m, i) => (
               <Reveal
                 as="li"
@@ -251,7 +251,7 @@ export function ITCourse({ course }: { course: Course }) {
 
       {/* ── Careers ──────────────────────────────────────────────────────── */}
       <section aria-labelledby="careers">
-        <div className="mx-auto grid max-w-[90rem] gap-14 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20 lg:px-16">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-14 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20 lg:px-16">
           <Reveal>
             <Label className="text-story-bright">04 — Where it leads</Label>
             <h2
@@ -295,7 +295,7 @@ export function ITCourse({ course }: { course: Course }) {
 
       {/* ── Practical details + questions ────────────────────────────────── */}
       <section aria-labelledby="details" className="border-t border-white/12">
-        <div className="mx-auto grid max-w-[90rem] gap-16 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-16">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-16 px-5 py-24 sm:px-10 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-16">
           <Reveal>
             <Label className="text-story-bright">05 — Before you join</Label>
             <h2
@@ -373,7 +373,7 @@ export function ITCourse({ course }: { course: Course }) {
               IT overview →
             </Link>
           </div>
-          <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {others.map((c) => {
               const n = itCourses.findIndex((x) => x.slug === c.slug) + 1;
               return (

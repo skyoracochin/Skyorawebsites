@@ -127,7 +127,7 @@ export function HomeIntro() {
     <section id={scene2.id} aria-labelledby="intro-title" className="scroll-mt-16">
       <div className={`${wrap} pt-28 sm:pt-40`}>
         <p className={kicker}>{scene2.kicker}</p>
-        <div className="mt-8 grid gap-10 lg:grid-cols-[1.35fr_0.65fr] lg:items-end lg:gap-24">
+        <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[1.35fr_0.65fr] lg:items-end lg:gap-24">
           <RevealLines id="intro-title" className={h2} lines={toneLines(scene2.headline, 3)} />
           <p className="max-w-md text-lg leading-relaxed text-[#777777] lg:pb-3">{scene2.body}</p>
         </div>
@@ -276,7 +276,7 @@ export function HomePlaybook() {
 
         <ProgressRule className="mt-16 hidden sm:mt-24 lg:block" />
         <StaggerGroup>
-          <ol className="grid gap-x-10 lg:grid-cols-4">
+          <ol className="grid grid-cols-1 gap-x-10 lg:grid-cols-4">
             {scene5.chapters.map((c, i) => (
               <li
                 key={c.key}
@@ -415,7 +415,7 @@ export function HomeSchools() {
         {/* How the teaching works. */}
         {mentorship && (
           <div className="mt-20 border-t border-[#171717]/15 pt-10 sm:mt-28">
-            <div className="grid gap-4 lg:grid-cols-[1fr_1fr] lg:gap-24">
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_1fr] lg:gap-24">
               <p className="font-display text-[clamp(1.6rem,2.8vw,2.5rem)] leading-[1.05] font-semibold tracking-[-0.03em]">
                 {mentorship.lead}
               </p>
@@ -436,7 +436,7 @@ export function HomeWhy() {
   return (
     <section id={scene4.id} aria-labelledby="why-title">
       <div className={`${wrap} py-28 sm:py-40`}>
-        <div className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <p className={kicker}>Why Skyora</p>
             <RevealLines
@@ -471,7 +471,7 @@ export function HomeWhy() {
 
         {/* Proof: the counters, ruled, no cards. */}
         <div className="mt-24 sm:mt-32">
-          <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
             <p className={kicker}>{scene4.kicker}</p>
             <p className="max-w-xl text-lg leading-relaxed text-[#777777]">{scene4.body}</p>
           </div>
@@ -498,7 +498,7 @@ export function HomeMentors() {
   return (
     <section aria-labelledby="mentors-title" className="bg-[#E7E7E4]">
       <div className={`${wrap} py-28 sm:py-36`}>
-        <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-24">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-24">
           <div>
             <p className={kicker}>The mentors</p>
             <h2 id="mentors-title" className={`${h2Side} mt-8`}>
@@ -587,7 +587,7 @@ export function HomeFaq() {
         </div>
         <div className="space-y-12">
           {groups.map((g, gi) => (
-            <div key={g.name} className="grid gap-4 sm:grid-cols-[9rem_1fr] sm:gap-8">
+            <div key={g.name} className="grid grid-cols-1 gap-4 sm:grid-cols-[9rem_1fr] sm:gap-8">
               <p className={`${kicker} pt-6`}>{g.name}</p>
               <div className={`border-t ${rule}`}>
                 {g.items.map((f, fi) => (

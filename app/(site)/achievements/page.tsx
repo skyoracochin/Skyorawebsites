@@ -32,7 +32,7 @@ export default function AchievementsRoute() {
 
       <Section>
         {confirmed.length > 0 ? (
-          <ul className="grid gap-5 md:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-5 md:grid-cols-2">
             {confirmed.map((item) => (
               <li key={item.title} className="border-line bg-raised/40 rounded-2xl border p-7">
                 {item.date && <span className="label-mono">{item.date}</span>}

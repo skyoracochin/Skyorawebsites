@@ -125,7 +125,7 @@ export function AboutOurStory() {
     >
       <Contours seed={9} className="-bottom-[30%] -left-[25%] -z-10 w-[70vw] text-[#3d2d20]/10" />
       <div className="mx-auto max-w-[90rem] px-5 pt-24 pb-24 sm:px-10 sm:pt-32 lg:px-16 lg:pb-12">
-        <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
           <Reveal>
             <Kicker className="text-amber-600">{story.kicker}</Kicker>
             <Headline
@@ -155,7 +155,7 @@ export function AboutOurStory() {
               vectorEffect="non-scaling-stroke"
             />
           </svg>
-          <ol className="grid gap-14 sm:grid-cols-2 lg:block">
+          <ol className="grid grid-cols-1 gap-14 sm:grid-cols-2 lg:block">
             {story.stops.map((stop, i) => (
               <Reveal
                 as="li"
@@ -213,7 +213,7 @@ export function AboutPurpose() {
           />
         </Reveal>
 
-        <div className="grid gap-14 md:grid-cols-2 md:gap-20">
+        <div className="grid grid-cols-1 gap-14 md:grid-cols-2 md:gap-20">
           {[purpose.mission, purpose.vision].map((block, i) => (
             <Reveal key={block.heading} delay={i * 140}>
               <p className="flex items-center gap-3 font-mono text-xs tracking-[0.22em] text-amber-300 uppercase">
@@ -278,7 +278,7 @@ export function AboutSchools() {
   return (
     <section aria-labelledby="schools-title" className="bg-paper text-ink relative isolate">
       <div className="mx-auto max-w-[90rem] px-5 py-24 sm:px-10 sm:py-32 lg:px-16">
-        <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-20">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-20">
           <Reveal>
             <Kicker className="text-amber-600">{schools.kicker}</Kicker>
             <Headline
@@ -357,7 +357,7 @@ export function AboutCoding() {
   return (
     <section aria-labelledby="coding-title" className="bg-ink relative isolate text-white">
       <TornEdge fill={PAPER} position="top" seed={41} />
-      <div className="mx-auto grid max-w-[90rem] gap-14 px-5 pt-32 pb-28 sm:px-10 sm:pt-40 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:px-16">
+      <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-14 px-5 pt-32 pb-28 sm:px-10 sm:pt-40 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:px-16">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <Parallax className="relative aspect-[4/3] lg:aspect-[4/5]">
             <Photo
@@ -432,7 +432,7 @@ export function AboutAviation() {
       />
 
       <div className="mx-auto flex min-h-[110svh] max-w-[90rem] flex-col justify-between gap-24 px-5 pt-40 pb-32 sm:px-10 lg:px-16">
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
           <Reveal>
             <SchoolLogo school="aviation" className="mb-10 h-20 sm:h-24" />
             <Kicker className="text-amber-300">{aviation.kicker}</Kicker>
@@ -447,7 +447,7 @@ export function AboutAviation() {
           </Reveal>
         </div>
 
-        <ol className="grid border-t border-white/30 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="grid grid-cols-1 border-t border-white/30 sm:grid-cols-2 lg:grid-cols-4">
           {aviationCourses.map((c, i) => (
             <Reveal as="li" key={c.slug} delay={i * 80}>
               <Link
@@ -513,7 +513,7 @@ export function AboutLearning() {
           />
         </Reveal>
 
-        <div className="mt-16 grid gap-x-12 lg:grid-cols-[1fr_1.05fr_1fr] lg:items-center">
+        <div className="mt-16 grid grid-cols-1 gap-x-12 lg:grid-cols-[1fr_1.05fr_1fr] lg:items-center">
           <Reveal className="border-ink/15 border-t lg:order-1">
             {a && <Item item={a} align="left" />}
             {c && <Item item={c} align="left" />}

@@ -117,7 +117,7 @@ export function CourseFilters({ courses }: { courses: Course[] }) {
 
   return (
     <div>
-      <div className="border-line bg-raised/30 grid gap-7 rounded-2xl border p-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="border-line bg-raised/30 grid grid-cols-1 gap-7 rounded-2xl border p-6 sm:grid-cols-2 lg:grid-cols-3">
         <FilterGroup
           label="Department"
           options={CATEGORIES}
@@ -141,7 +141,7 @@ export function CourseFilters({ courses }: { courses: Course[] }) {
       </p>
 
       {filtered.length > 0 ? (
-        <ul className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           {filtered.map((course) => (
             <li key={course.slug}>
               <CourseCard course={course} />

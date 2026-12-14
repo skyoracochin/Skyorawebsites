@@ -86,7 +86,7 @@ export default function KochiRoute() {
       {/* The centre */}
       {whereWeAre && (
         <section aria-labelledby="centre-title" className={`bg-[#E7E7E4] ${edPx} py-24 sm:py-32`}>
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
               <p className={edKicker}>The centre</p>
               <h2 id="centre-title" className={`${edH2} mt-4`}>
@@ -146,7 +146,7 @@ export default function KochiRoute() {
 
       {/* Who we train */}
       <section aria-labelledby="train-title" className={`${edPx} py-24 sm:py-32`}>
-        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <p className={edKicker}>Programmes in Kochi</p>
             <h2 id="train-title" className={`${edH2} mt-4`}>

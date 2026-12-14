@@ -191,7 +191,7 @@ export function EditorialClose({
         >
           {title}
         </h2>
-        <div className="mt-10 grid gap-10 border-t border-white/15 pt-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="mt-10 grid grid-cols-1 gap-10 border-t border-white/15 pt-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <p className="max-w-xl text-lg leading-relaxed text-white/70">{body}</p>
             <p className="mt-6 text-sm text-white/55">

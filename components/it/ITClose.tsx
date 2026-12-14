@@ -87,7 +87,7 @@ export function ITClose() {
           ))}
         </h2>
 
-        <div className="mt-12 grid gap-10 border-t border-white/20 pt-8 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="mt-12 grid grid-cols-1 gap-10 border-t border-white/20 pt-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <p className="max-w-xl text-lg leading-relaxed text-white/75 sm:text-xl">
             {itPage.cta.body}
           </p>
@@ -99,7 +99,7 @@ export function ITClose() {
           </div>
         </div>
 
-        <ul className="mt-10 grid gap-px sm:grid-cols-3">
+        <ul className="mt-10 grid grid-cols-1 gap-px sm:grid-cols-3">
           {channels.map((c) => (
             <li key={c.label}>
               <a

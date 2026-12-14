@@ -126,7 +126,7 @@ export function CertGallery({ panels }: { panels: CertPanel[] }) {
           </p>
         </div>
 
-        <ol className="stack:block stack:h-full stack:max-w-none stack:[perspective:1700px] stack:[transform-style:preserve-3d] mx-auto grid max-w-6xl gap-5 sm:grid-cols-2">
+        <ol className="stack:block stack:h-full stack:max-w-none stack:[perspective:1700px] stack:[transform-style:preserve-3d] mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2">
           {panels.map((panel) => (
             <li
               key={panel.id}
@@ -163,7 +163,7 @@ export function CertGallery({ panels }: { panels: CertPanel[] }) {
         className="m-auto max-h-[92svh] w-[min(94vw,62rem)] overflow-y-auto rounded-2xl bg-[#F5F5F2] p-0 text-[#171717] shadow-2xl backdrop:bg-[#171717]/60 backdrop:backdrop-blur-sm"
       >
         {open && (
-          <div className="grid gap-8 p-6 sm:p-9 md:grid-cols-[1.15fr_0.85fr] md:items-center md:gap-10">
+          <div className="grid grid-cols-1 gap-8 p-6 sm:p-9 md:grid-cols-[1.15fr_0.85fr] md:items-center md:gap-10">
             <div className="rounded-xl shadow-[0_30px_60px_-30px_rgba(23,23,23,0.55)]">
               <CertFace panel={open} />
             </div>
