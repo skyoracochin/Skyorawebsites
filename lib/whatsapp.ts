@@ -127,7 +127,8 @@ async function sendCloud(lead: Lead) {
 
 async function sendCallMeBot(lead: Lead) {
   const url = new URL("https://api.callmebot.com/whatsapp.php");
-  url.searchParams.set("phone", recipient());
+  // CallMeBot documents the number in international format with a leading "+".
+  url.searchParams.set("phone", `+${recipient()}`);
   url.searchParams.set("text", leadText(lead));
   url.searchParams.set("apikey", process.env.CALLMEBOT_APIKEY ?? "");
   const response = await fetchWithTimeout(url.toString());
