@@ -71,133 +71,139 @@ export function Navbar() {
   };
 
   return (
-    <header
-      className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-colors duration-500",
-        scrolled
-          ? "border-line/80 bg-ground/85 border-b backdrop-blur-xl"
-          : "border-b border-transparent",
-      )}
-    >
-      <Container className="flex h-16 items-center justify-between gap-4 lg:h-18">
-        <Logo />
+    <>
+      <header
+        className={cn(
+          "fixed inset-x-0 top-0 z-50 transition-colors duration-500",
+          scrolled || open
+            ? "border-line/80 bg-ground/85 border-b backdrop-blur-xl"
+            : "border-b border-transparent",
+        )}
+      >
+        <Container className="flex h-16 items-center justify-between gap-4 lg:h-18">
+          <Logo />
 
-        <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
-          {nav.map((item) =>
-            item.children ? (
-              <div
-                key={item.label}
-                className="relative"
-                onMouseEnter={() => {
-                  cancelClose();
-                  setOpenMenu(item.label);
-                }}
-                onMouseLeave={scheduleClose}
-                onFocus={() => setOpenMenu(item.label)}
-                onBlur={(e) => {
-                  if (!e.currentTarget.contains(e.relatedTarget as Node)) setOpenMenu(null);
-                }}
-              >
+          <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
+            {nav.map((item) =>
+              item.children ? (
+                <div
+                  key={item.label}
+                  className="relative"
+                  onMouseEnter={() => {
+                    cancelClose();
+                    setOpenMenu(item.label);
+                  }}
+                  onMouseLeave={scheduleClose}
+                  onFocus={() => setOpenMenu(item.label)}
+                  onBlur={(e) => {
+                    if (!e.currentTarget.contains(e.relatedTarget as Node)) setOpenMenu(null);
+                  }}
+                >
+                  <Link
+                    href={item.href}
+                    aria-expanded={openMenu === item.label}
+                    className={cn(
+                      "flex items-center gap-1 rounded-full px-3 py-2 text-sm transition-colors",
+                      isActive(item.href)
+                        ? "text-amber-300 underline decoration-amber-400 decoration-2 underline-offset-[10px]"
+                        : "text-muted hover:text-text",
+                    )}
+                  >
+                    {item.label}
+                    <svg
+                      viewBox="0 0 10 6"
+                      aria-hidden
+                      className="h-1.5 w-2.5 fill-current opacity-60"
+                    >
+                      <path d="M0 0h10L5 6z" />
+                    </svg>
+                  </Link>
+
+                  {openMenu === item.label && (
+                    <div className="absolute top-full left-0 pt-2">
+                      <ul className="border-line bg-raised/95 w-72 rounded-2xl border p-2 shadow-2xl backdrop-blur-xl">
+                        {item.children.map((child) => (
+                          <li key={child.href}>
+                            <Link
+                              href={child.href}
+                              className="hover:bg-ground/80 block rounded-xl px-3 py-2 text-sm transition-colors"
+                            >
+                              <span className="block">{child.label}</span>
+                              {child.description && (
+                                <span className="text-muted mt-0.5 block text-xs">
+                                  {child.description}
+                                </span>
+                              )}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              ) : (
                 <Link
+                  key={item.href}
                   href={item.href}
-                  aria-expanded={openMenu === item.label}
                   className={cn(
-                    "flex items-center gap-1 rounded-full px-3 py-2 text-sm transition-colors",
+                    "rounded-full px-3 py-2 text-sm transition-colors",
                     isActive(item.href)
                       ? "text-amber-300 underline decoration-amber-400 decoration-2 underline-offset-[10px]"
                       : "text-muted hover:text-text",
                   )}
                 >
                   {item.label}
-                  <svg
-                    viewBox="0 0 10 6"
-                    aria-hidden
-                    className="h-1.5 w-2.5 fill-current opacity-60"
-                  >
-                    <path d="M0 0h10L5 6z" />
-                  </svg>
                 </Link>
+              ),
+            )}
+          </nav>
 
-                {openMenu === item.label && (
-                  <div className="absolute top-full left-0 pt-2">
-                    <ul className="border-line bg-raised/95 w-72 rounded-2xl border p-2 shadow-2xl backdrop-blur-xl">
-                      {item.children.map((child) => (
-                        <li key={child.href}>
-                          <Link
-                            href={child.href}
-                            className="hover:bg-ground/80 block rounded-xl px-3 py-2 text-sm transition-colors"
-                          >
-                            <span className="block">{child.label}</span>
-                            {child.description && (
-                              <span className="text-muted mt-0.5 block text-xs">
-                                {child.description}
-                              </span>
-                            )}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            ) : (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={cn(
-                  "rounded-full px-3 py-2 text-sm transition-colors",
-                  isActive(item.href)
-                    ? "text-amber-300 underline decoration-amber-400 decoration-2 underline-offset-[10px]"
-                    : "text-muted hover:text-text",
-                )}
-              >
-                {item.label}
-              </Link>
-            ),
-          )}
-        </nav>
-
-        <div className="flex items-center gap-2">
-          <ButtonLink href="/contact" size="sm" className="hidden sm:inline-flex">
-            Book Free Call
-          </ButtonLink>
-          <Button
-            variant="ghost"
-            size="sm"
-            className="border-line !px-3 lg:hidden"
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            onClick={() => setOpen((v) => !v)}
-          >
-            <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
-            <svg
-              viewBox="0 0 20 14"
-              aria-hidden
-              className="h-3.5 w-5 stroke-current"
-              strokeWidth="1.6"
+          <div className="flex items-center gap-2">
+            <ButtonLink href="/contact" size="sm" className="hidden sm:inline-flex">
+              Book Free Call
+            </ButtonLink>
+            <Button
+              variant="ghost"
+              size="sm"
+              className="border-line !px-3 lg:hidden"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              onClick={() => setOpen((v) => !v)}
             >
-              {open ? (
-                <>
-                  <path d="M3 2l14 10" />
-                  <path d="M17 2L3 12" />
-                </>
-              ) : (
-                <>
-                  <path d="M0 2h20" />
-                  <path d="M0 7h20" />
-                  <path d="M0 12h12" />
-                </>
-              )}
-            </svg>
-          </Button>
-        </div>
-      </Container>
+              <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
+              <svg
+                viewBox="0 0 20 14"
+                aria-hidden
+                className="h-3.5 w-5 stroke-current"
+                strokeWidth="1.6"
+              >
+                {open ? (
+                  <>
+                    <path d="M3 2l14 10" />
+                    <path d="M17 2L3 12" />
+                  </>
+                ) : (
+                  <>
+                    <path d="M0 2h20" />
+                    <path d="M0 7h20" />
+                    <path d="M0 12h12" />
+                  </>
+                )}
+              </svg>
+            </Button>
+          </div>
+        </Container>
+      </header>
 
-      {/* Full-screen mobile overlay. Links stagger in via an index-driven delay. */}
+      {/* Full-screen mobile overlay. Links stagger in via an index-driven delay.
+          It must sit outside <header>: once scrolled, the header has a
+          backdrop-filter, which makes it the containing block for fixed
+          descendants — the overlay would shrink to the 64px bar and vanish. */}
       <div
         id="mobile-menu"
         hidden={!open}
-        className="bg-ground/98 fixed inset-0 top-16 z-50 overflow-y-auto backdrop-blur-xl lg:hidden"
+        data-lenis-prevent
+        className="bg-ground/98 fixed inset-0 top-16 z-50 overflow-y-auto overscroll-contain backdrop-blur-xl lg:hidden"
       >
         <Container className="flex flex-col gap-8 pt-8 pb-24">
           <nav aria-label="Mobile" className="flex flex-col">
@@ -246,6 +252,6 @@ export function Navbar() {
           </ButtonLink>
         </Container>
       </div>
-    </header>
+    </>
   );
 }
