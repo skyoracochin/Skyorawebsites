@@ -98,7 +98,7 @@ export default function CertificationsRoute() {
       {/* ── 1. Hero ───────────────────────────────────────────────────── */}
       <section
         aria-labelledby="cert-title"
-        className="relative flex min-h-svh flex-col justify-between px-4 pt-28 pb-8 sm:px-8 sm:pt-32 lg:px-12"
+        className="relative flex flex-col justify-between gap-12 px-4 pt-28 pb-14 sm:px-8 sm:pt-32 lg:min-h-svh lg:gap-0 lg:px-12 lg:pb-8"
       >
         <div className="flex items-start justify-between gap-6 font-mono text-[0.6875rem] tracking-[0.2em] text-[#777777] uppercase">
           <p>Skyora Group of Institutions</p>
@@ -126,7 +126,7 @@ export default function CertificationsRoute() {
           </div>
         </div>
 
-        <p className="flex items-center gap-3 font-mono text-[0.6875rem] tracking-[0.2em] text-[#777777] uppercase">
+        <p className="hidden items-center gap-3 font-mono text-[0.6875rem] tracking-[0.2em] text-[#777777] uppercase lg:flex">
           <span aria-hidden className="relative block h-9 w-px overflow-hidden bg-[#171717]/15">
             <span className="absolute inset-x-0 top-0 h-3 bg-[#171717] motion-safe:animate-[scroll-cue_1.8s_ease-in-out_infinite]" />
           </span>

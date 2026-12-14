@@ -75,7 +75,7 @@ export function StoryCareers({
         className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgba(8,9,11,0.94)_0%,rgba(8,9,11,0.6)_50%,rgba(8,9,11,0.35)_100%)]"
       />
 
-      <div className="mx-auto flex min-h-svh max-w-[90rem] flex-col justify-end px-5 py-24 sm:px-10 lg:px-16 lg:py-28">
+      <div className="mx-auto flex max-w-[90rem] flex-col justify-end px-5 py-24 sm:px-10 lg:min-h-svh lg:px-16 lg:py-28">
         <div className="text-story-bright">
           <ChapterIndex index={careers.index}>{careers.kicker}</ChapterIndex>
         </div>

@@ -33,7 +33,7 @@ export function CtaBand({
     : site.whatsapp.defaultMessage;
 
   return (
-    <section className="py-20 lg:py-28">
+    <section className="py-14 sm:py-20 lg:py-28">
       <Container>
         <div className="border-line bg-raised/40 relative isolate overflow-hidden rounded-3xl border px-7 py-16 text-center sm:px-12 lg:py-20">
           <Glow

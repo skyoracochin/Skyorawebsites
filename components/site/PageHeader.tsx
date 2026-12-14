@@ -108,7 +108,7 @@ export function Section({
     <section
       id={id}
       className={cn(
-        "border-line/60 relative isolate overflow-hidden border-b py-20 lg:py-28",
+        "border-line/60 relative isolate overflow-hidden border-b py-14 sm:py-20 lg:py-28",
         bleed && "bg-raised/25",
         className,
       )}

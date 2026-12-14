@@ -79,7 +79,7 @@ export function StoryStatements({
             key={statement.text.join(" ")}
             data-frame
             className={cn(
-              "story:absolute story:inset-0 story:min-h-0 story:px-16 story:py-14 flex min-h-[62svh] items-end px-5 py-16 sm:px-10",
+              "story:absolute story:inset-0 story:min-h-0 story:px-16 story:py-14 flex items-end px-5 py-20 sm:px-10 sm:py-24",
               toneClass[statement.tone],
             )}
           >

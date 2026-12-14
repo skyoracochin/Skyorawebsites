@@ -68,7 +68,7 @@ export function ITManifesto() {
         className="absolute inset-0 -z-10 bg-[radial-gradient(55%_45%_at_15%_100%,rgba(45,212,191,0.10),transparent_70%)]"
       />
 
-      <div className="story:h-svh story:pb-12 story:pt-[calc(72px+5vh)] mx-auto flex min-h-svh max-w-[90rem] flex-col px-5 pt-32 pb-16 sm:px-10 lg:px-16">
+      <div className="story:h-svh story:pb-12 story:pt-[calc(72px+5vh)] mx-auto flex max-w-[90rem] flex-col px-5 pt-32 pb-16 sm:px-10 lg:min-h-svh lg:px-16">
         <div className="flex items-center gap-4">
           <SchoolLogo school="coding" variant="mark" decorative className="h-12 sm:h-14" priority />
           <p className="font-mono text-xs font-medium tracking-[0.22em] text-white/60 uppercase">
@@ -92,7 +92,7 @@ export function ITManifesto() {
 
         <div
           data-cue
-          className="flex items-center gap-4 font-mono text-xs tracking-[0.22em] text-white/55 uppercase"
+          className="hidden items-center gap-4 font-mono text-xs tracking-[0.22em] text-white/55 uppercase lg:flex"
         >
           <span aria-hidden className="relative block h-10 w-px overflow-hidden bg-white/15">
             <span className="bg-story-bright absolute inset-x-0 top-0 h-1/2 motion-safe:animate-[cue_2.2s_ease-in-out_infinite]" />

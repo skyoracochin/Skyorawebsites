@@ -203,7 +203,7 @@ export function AboutPurpose() {
         className="absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,rgba(29,22,17,0.82)_0%,rgba(29,22,17,0.55)_45%,rgba(29,22,17,0.94)_100%)]"
       />
 
-      <div className="mx-auto flex min-h-svh max-w-[90rem] flex-col justify-between gap-20 px-5 pt-36 pb-32 sm:px-10 lg:px-16">
+      <div className="mx-auto flex max-w-[90rem] flex-col justify-between gap-14 px-5 pt-28 pb-24 sm:gap-20 sm:px-10 sm:pt-36 sm:pb-32 lg:min-h-svh lg:px-16">
         <Reveal>
           <Kicker className="text-amber-300">{purpose.kicker}</Kicker>
           <Headline
@@ -540,7 +540,7 @@ export function AboutClose() {
   return (
     <section
       aria-labelledby="close-title"
-      className="relative isolate flex min-h-svh items-center overflow-hidden bg-[#1d1611] text-white"
+      className="relative isolate flex items-center overflow-hidden bg-[#1d1611] text-white lg:min-h-svh"
     >
       <TornEdge fill={PAPER} position="top" seed={71} />
       <Parallax className="absolute inset-0 -z-10" amount={10}>
@@ -551,7 +551,7 @@ export function AboutClose() {
         className="to-ground absolute inset-0 -z-10 bg-gradient-to-b from-black/45 via-black/30"
       />
 
-      <div className="mx-auto w-full max-w-5xl px-5 py-40 text-center sm:px-10">
+      <div className="mx-auto w-full max-w-5xl px-5 py-28 text-center sm:px-10 sm:py-40">
         <Reveal>
           <Headline
             id="close-title"
