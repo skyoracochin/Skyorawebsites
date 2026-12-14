@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { Suspense, useEffect, useRef, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import gsap from "gsap";
@@ -30,8 +30,6 @@ export function scrollToY(top: number) {
 }
 
 export function LenisProvider({ children }: { children: ReactNode }) {
-  useRouteScrollReset();
-
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -73,7 +71,16 @@ export function LenisProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  return children;
+  return (
+    <>
+      {/* usePathname() is request data under cacheComponents, so the reset
+          sits in its own Suspense boundary and the shell still prerenders. */}
+      <Suspense fallback={null}>
+        <RouteScrollReset />
+      </Suspense>
+      {children}
+    </>
+  );
 }
 
 /**
@@ -90,7 +97,7 @@ export function LenisProvider({ children }: { children: ReactNode }) {
  * listeners added here, so a traversal is only known a frame later — the
  * frame-later pass checks for it and leaves the restored position alone.
  */
-function useRouteScrollReset() {
+function RouteScrollReset() {
   const pathname = usePathname();
   const first = useRef(true);
   const fromHistory = useRef(false);
@@ -125,4 +132,6 @@ function useRouteScrollReset() {
     });
     return () => cancelAnimationFrame(frame);
   }, [pathname]);
+
+  return null;
 }
