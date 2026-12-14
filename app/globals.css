@@ -1,0 +1,299 @@
+@import "tailwindcss";
+
+/* Desktop with motion allowed: the only condition under which the /aviation
+   story pins and animates. Everything else gets the stacked layout. Keep in
+   step with STORY_MEDIA in components/story/useScene.ts. */
+@custom-variant story (@media (width >= 64rem) and (prefers-reduced-motion: no-preference));
+
+/* Tablet and up with motion allowed: the stacking certificate panels pin and
+   animate. Keep in step with STACK_MEDIA in components/certifications/CertStack.tsx. */
+@custom-variant stack (@media (width >= 48rem) and (prefers-reduced-motion: no-preference));
+
+/* ===========================================================================
+   SKYORA DESIGN SYSTEM — "Warm amber + teal on darkness"
+   Amber = Aviation and the human spark.  Teal = IT and intellect.
+   The site is dark-first; there is no light theme by design.
+   =========================================================================== */
+
+@theme {
+  /* Drop Tailwind's own amber/teal ramps so the only amber and teal in the
+     codebase are Skyora's. Anything outside these steps is a mistake. */
+  --color-amber-*: initial;
+  --color-teal-*: initial;
+
+  /* Surfaces */
+  --color-void: #040608; /* deepest background, scene 1 */
+  /* Page background. Named "ground", not "base": a --color-base token makes
+     Tailwind's text-base (a font size) also set the text colour to the page
+     background, which silently hides text. */
+  --color-ground: #070b0f;
+  --color-raised: #0d141a; /* cards, panels */
+  --color-line: #1b2730; /* borders, dividers */
+
+  /* Amber — primary glow */
+  --color-amber-300: #ffd08a;
+  --color-amber-400: #ffb547;
+  --color-amber-600: #e07a1f;
+  --color-ember: #b4451a;
+
+  /* Teal — secondary glow */
+  --color-teal-300: #7ff3e1;
+  --color-teal-400: #2dd4bf;
+  --color-teal-700: #0f766e;
+
+  /* Type colours */
+  --color-text: #f3ece2; /* warm off-white */
+  --color-muted: #8b9aa6;
+
+  /* Editorial palette, used by the /aviation scroll story: a light ground to
+     set against the dark one, a deeper black for full-bleed panels, and the
+     blue of the homepage portrait as the accent. */
+  --color-skyora: #2459e0;
+  /* Accent for the scroll-story components (components/story). Defaults to the
+     aviation blue; a page overrides both on its wrapper, e.g. /it uses teal.
+     --color-story fills panels and buttons under white text; --color-story-bright
+     is the accent colour for small text on the dark ground. */
+  --color-story: #2459e0;
+  --color-story-bright: #4d7cff;
+  --color-paper: #f2eee6;
+  --color-ink: #08090b;
+
+  /* State */
+  --color-success: #34d399;
+  --color-danger: #f87171;
+
+  /* Families (values come from lib/fonts.ts) */
+  --font-display: var(--font-clash), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-satoshi), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quint: cubic-bezier(0.83, 0, 0.17, 1);
+}
+
+/* Spec-named aliases. Use these in GLSL uniforms, inline styles and anywhere a
+   raw colour string is needed, so there is one source of truth. */
+:root {
+  --bg-void: var(--color-void);
+  --bg-base: var(--color-ground);
+  --bg-raised: var(--color-raised);
+  --line: var(--color-line);
+  --amber-300: var(--color-amber-300);
+  --amber-400: var(--color-amber-400);
+  --amber-600: var(--color-amber-600);
+  --ember: var(--color-ember);
+  --teal-300: var(--color-teal-300);
+  --teal-400: var(--color-teal-400);
+  --teal-700: var(--color-teal-700);
+  --text: var(--color-text);
+  --text-muted: var(--color-muted);
+
+  color-scheme: dark;
+  /* Set by LenisProvider; lets CSS react to the active scroll engine. */
+  --scroll-progress: 0;
+}
+
+/* Stacking order for the shell, in one place:
+     20  vignette          (decorative, below everything)
+     30  floating contacts
+     50  header + mobile menu overlay
+     60  grain             (decorative, above content, pointer-events-none)
+     70  skip link         (must beat the header when focused)
+   The canvas added in Phase 1 sits at 10, behind the content. */
+
+@layer base {
+  html {
+    /* Lenis drives smooth scrolling; native smooth would fight it. */
+    scroll-behavior: auto;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--color-ground);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Amber focus ring everywhere, visible against near-black. */
+  :focus-visible {
+    outline: 2px solid var(--color-amber-400);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-amber-400);
+    color: var(--color-void);
+  }
+
+  /* Headline defaults: huge and tight is part of the brand. */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 0.95;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Lenis requires this while it is active (class added by the provider). */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  /* Small mono label used for kickers, stats and the preloader percentage. */
+  .label-mono {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  .text-gradient-brand {
+    background-image: linear-gradient(
+      100deg,
+      var(--color-amber-300),
+      var(--color-amber-400) 45%,
+      var(--color-teal-400)
+    );
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Glow kept to a minimum in CSS — scene glow comes from bloom. */
+  .glow-amber {
+    box-shadow:
+      0 0 0 1px color-mix(in oklab, var(--color-amber-400) 40%, transparent),
+      0 8px 40px -8px color-mix(in oklab, var(--color-amber-400) 55%, transparent);
+  }
+
+  .glow-teal {
+    box-shadow:
+      0 0 0 1px color-mix(in oklab, var(--color-teal-400) 40%, transparent),
+      0 8px 40px -8px color-mix(in oklab, var(--color-teal-400) 45%, transparent);
+  }
+}
+
+/* Aviation course pages: copy rising in, the hero photograph unveiling
+   upward and settling from a slight zoom. Used only under motion-safe. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes unveil {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.12);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Endless sideways drift (homepage partner strip). Content is repeated so
+   moving it by half its width lands on an identical frame. */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* The /it scroll cue: a short light running down a hairline. */
+@keyframes cue {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(200%);
+  }
+}
+
+/* Staggered entrance for the mobile overlay links. */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Grain tile is nudged between four offsets so the noise shimmers without
+   re-rendering the SVG. Steps, not a smooth tween, or it reads as a gradient. */
+@keyframes grain {
+  0% {
+    background-position: 0 0;
+  }
+  25% {
+    background-position: -40px 20px;
+  }
+  50% {
+    background-position: 30px -30px;
+  }
+  75% {
+    background-position: -20px -40px;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+/* Honour the OS setting globally; scene-level handling lives in the R3F tree. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* /certifications hero: the bar that travels down the scroll cue. */
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(300%);
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "from": "/",
+    "to": "/",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/about",
+    "to": "/about",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/achievements",
+    "to": "/achievements",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/aviation",
+    "to": "/aviation",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/certifications",
+    "to": "/certifications",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/contact",
+    "to": "/contact",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/it",
+    "to": "/it",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/it/artificial-intelligence",
+    "to": "/courses/artificial-intelligence",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/it/data-analytics",
+    "to": "/courses/data-analytics",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/it/data-science",
+    "to": "/courses/data-science",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/it/machine-learning",
+    "to": "/courses/machine-learning",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/mentorship",
+    "to": "/mentorship",
+    "permanent": true,
+    "needsReview": false
+  },
+  {
+    "from": "/placements",
+    "to": "/placements",
+    "permanent": true,
+    "needsReview": false
+  }
+]

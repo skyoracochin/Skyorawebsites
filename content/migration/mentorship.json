@@ -1,0 +1,228 @@
+{
+  "oldUrl": "https://www.skyoragroup.com/mentorship",
+  "oldPath": "/mentorship",
+  "newRoute": "/mentorship",
+  "httpStatus": 200,
+  "title": "Career Mentorship — 1:1 Guidance from Aviation & IT Professionals | Skyora Group of Institutes",
+  "metaDescription": "Skyora's mentorship program in Kochi, Kerala: 1:1 mentoring with industry mentors from aviation and IT, mock interviews, resume preparation, career roadmap and placement guidance for freshers and graduates.",
+  "h1": [
+    "Mentored by people who do the job"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Mentored by people who do the job"
+    },
+    {
+      "level": 2,
+      "text": "HOW THE PROGRAM WORKS"
+    },
+    {
+      "level": 3,
+      "text": "1:1 mentoring"
+    },
+    {
+      "level": 3,
+      "text": "Mock interviews"
+    },
+    {
+      "level": 3,
+      "text": "Resume preparation"
+    },
+    {
+      "level": 3,
+      "text": "Industry projects"
+    },
+    {
+      "level": 2,
+      "text": "MEET THE MENTORS"
+    },
+    {
+      "level": 2,
+      "text": "Ready for your 1:1?"
+    },
+    {
+      "level": 3,
+      "text": "Quick Links"
+    },
+    {
+      "level": 3,
+      "text": "IT Programs"
+    },
+    {
+      "level": 3,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "headingLevel": null,
+      "paragraphs": [
+        "Skyora Mentorship Program"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Mentored by people who do the job",
+      "headingLevel": 1,
+      "paragraphs": [
+        "One-on-one guidance from working airline professionals and tech engineers — mock interviews, resume prep and a clear roadmap to your first offer letter.",
+        "What you get"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "HOW THE PROGRAM WORKS",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Not a lecture series — a working relationship with someone who does the job you're training for."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "1:1 mentoring",
+      "headingLevel": 3,
+      "paragraphs": [
+        "Every student is paired with a mentor from Aviation or IT — weekly one-on-one sessions, honest feedback and a plan built around your target job."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Mock interviews",
+      "headingLevel": 3,
+      "paragraphs": [
+        "Real interview panels — airline grooming rounds, HR screens and technical grills — recorded, reviewed and repeated until you walk in confident."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Resume preparation",
+      "headingLevel": 3,
+      "paragraphs": [
+        "Your resume, LinkedIn and portfolio rebuilt by mentors who actually screen candidates — highlighting projects and skills employers scan for."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Industry projects",
+      "headingLevel": 3,
+      "paragraphs": [
+        "Work on real datasets, real apps and real airline scenarios — the same deliverables you'll be handed on day one of the job.",
+        "Your mentors"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "MEET THE MENTORS",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Airline crew, data scientists, developers and placement specialists — every one of them works in the industry they teach.",
+        "Capt. Rekha Menon",
+        "Cabin Crew Mentor",
+        "Cabin Crew Mentor — 8 yrs airline experience",
+        "Arjun Deshpande",
+        "Senior Data Scientist",
+        "Senior Data Scientist — 12 yrs in ML & analytics",
+        "Sneha Kulkarni",
+        "Full Stack Mentor",
+        "Senior Developer — 10 yrs building products",
+        "Faisal Khan",
+        "Placement Head",
+        "Placement Head — 500+ students placed"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Ready for your 1:1?",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Apply for mentorship — tell us your track and target job, and a counsellor matches you with the right mentor within 24 hours.",
+        "Careers take flight here.",
+        "Skyora Group of Institutions — industry-focused Aviation & IT training with mentor-led programs, real projects and placement support."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Quick Links",
+      "headingLevel": 3,
+      "paragraphs": [],
+      "listItems": [
+        "Home",
+        "Aviation",
+        "IT & Software",
+        "Placements",
+        "Achievements",
+        "Mentorship",
+        "Certifications",
+        "About",
+        "Contact"
+      ]
+    },
+    {
+      "heading": "IT Programs",
+      "headingLevel": 3,
+      "paragraphs": [],
+      "listItems": [
+        "Data Science",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Analytics"
+      ]
+    },
+    {
+      "heading": "Contact",
+      "headingLevel": 3,
+      "paragraphs": [
+        "© 2026 Skyora Group of Institutions. All rights reserved.",
+        "We never share your data. Enquiries are used only for admission counselling."
+      ],
+      "listItems": [
+        "3rd Floor, Corner Stone Building, near Kadavanthara Metro Station, Pillar No. 783, Kochi, Kerala",
+        "+91 81297 81624",
+        "WhatsApp: +91 81297 81624",
+        "skyoracochin@gmail.com"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.skyoragroup.com/_next/image?url=%2Fimages%2Fskyora-logo.jpeg&w=1080&q=75",
+      "alt": "Skyora Group of Institutions",
+      "width": 1024,
+      "height": 1024,
+      "localPath": "images/image-0.jpg"
+    }
+  ],
+  "internalLinks": [
+    "/",
+    "/about",
+    "/achievements",
+    "/aviation",
+    "/certifications",
+    "/contact",
+    "/it",
+    "/it/artificial-intelligence",
+    "/it/data-analytics",
+    "/it/data-science",
+    "/it/machine-learning",
+    "/mentorship",
+    "/placements"
+  ],
+  "externalLinks": [
+    "https://github.com/skyora-org",
+    "https://instagram.com/skyorainstitutes",
+    "https://linkedin.com/company/skyora-group"
+  ],
+  "tels": [
+    "+918129781624"
+  ],
+  "mailtos": [
+    "skyoracochin@gmail.com"
+  ],
+  "whatsapps": [
+    "https://wa.me/918129781624?text=Hi%2C%20I%20want%20a%20course%20enquiry"
+  ],
+  "wordCount": 391,
+  "rawText": "SKYORA GROUP OF INSTITUTIONS Home Aviation IT Placements Achievements Mentorship Certifications About Contact BOOK FREE CALL SKYORA MENTORSHIP PROGRAM MENTORED BY PEOPLE WHO DO THE JOB One-on-one guidance from working airline professionals and tech engineers — mock interviews, resume prep and a clear roadmap to your first offer letter. APPLY FOR MENTORSHIP ASK ON WHATSAPP WHAT YOU GET HOW THE PROGRAM WORKS Not a lecture series — a working relationship with someone who does the job you're training for. 1:1 mentoring Every student is paired with a mentor from Aviation or IT — weekly one-on-one sessions, honest feedback and a plan built around your target job. Mock interviews Real interview panels — airline grooming rounds, HR screens and technical grills — recorded, reviewed and repeated until you walk in confident. Resume preparation Your resume, LinkedIn and portfolio rebuilt by mentors who actually screen candidates — highlighting projects and skills employers scan for. Industry projects Work on real datasets, real apps and real airline scenarios — the same deliverables you'll be handed on day one of the job. YOUR MENTORS MEET THE MENTORS Airline crew, data scientists, developers and placement specialists — every one of them works in the industry they teach. RM Capt. Rekha Menon Cabin Crew Mentor AVIATION Cabin Crew Mentor — 8 yrs airline experience AD Arjun Deshpande Senior Data Scientist IT & SOFTWARE Senior Data Scientist — 12 yrs in ML & analytics SK Sneha Kulkarni Full Stack Mentor IT & SOFTWARE Senior Developer — 10 yrs building products FK Faisal Khan Placement Head PLACEMENTS Placement Head — 500+ students placed READY FOR YOUR 1:1? Apply for mentorship — tell us your track and target job, and a counsellor matches you with the right mentor within 24 hours. APPLY FOR MENTORSHIP SEE CERTIFICATIONS SKYORA GROUP OF INSTITUTIONS Careers take flight here. Skyora Group of Institutions — industry-focused Aviation & IT training with mentor-led programs, real projects and placement support. QUICK LINKS Home Aviation IT & Software Placements Achievements Mentorship Certifications About Contact IT PROGRAMS Data Science Artificial Intelligence Machine Learning Data Analytics CONTACT 3rd Floor, Corner Stone Building, near Kadavanthara Metro Station, Pillar No. 783, Kochi, Kerala +91 81297 81624 WhatsApp: +91 81297 81624 skyoracochin@gmail.com © 2026 Skyora Group of Institutions. All rights reserved. We never share your data. Enquiries are used only for admission counselling. ADMIN LOGIN"
+}

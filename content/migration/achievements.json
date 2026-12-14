@@ -1,0 +1,130 @@
+{
+  "oldUrl": "https://www.skyoragroup.com/achievements",
+  "oldPath": "/achievements",
+  "newRoute": "/achievements",
+  "httpStatus": 200,
+  "title": "Achievements & Student Wins | Skyora Group of Institutes | Skyora Group of Institutes",
+  "metaDescription": "Explore hackathon podiums, shipped projects, global certifications, and placement letters achieved by Skyora Group students in Kochi, Kerala.",
+  "h1": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "RECEIPTS, NOT PROMISES"
+    },
+    {
+      "level": 3,
+      "text": "Quick Links"
+    },
+    {
+      "level": 3,
+      "text": "IT Programs"
+    },
+    {
+      "level": 3,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "headingLevel": null,
+      "paragraphs": [
+        "IT wins"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "RECEIPTS, NOT PROMISES",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Hackathon podiums, shipped projects, certifications and placement letters — timestamped proof of what our students do.",
+        "No achievements yet",
+        "The next one is being built — follow the GitHub banner above to watch it happen.",
+        "Careers take flight here.",
+        "Skyora Group of Institutions — industry-focused Aviation & IT training with mentor-led programs, real projects and placement support."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Quick Links",
+      "headingLevel": 3,
+      "paragraphs": [],
+      "listItems": [
+        "Home",
+        "Aviation",
+        "IT & Software",
+        "Placements",
+        "Achievements",
+        "Mentorship",
+        "Certifications",
+        "About",
+        "Contact"
+      ]
+    },
+    {
+      "heading": "IT Programs",
+      "headingLevel": 3,
+      "paragraphs": [],
+      "listItems": [
+        "Data Science",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Analytics"
+      ]
+    },
+    {
+      "heading": "Contact",
+      "headingLevel": 3,
+      "paragraphs": [
+        "© 2026 Skyora Group of Institutions. All rights reserved.",
+        "We never share your data. Enquiries are used only for admission counselling."
+      ],
+      "listItems": [
+        "3rd Floor, Corner Stone Building, near Kadavanthara Metro Station, Pillar No. 783, Kochi, Kerala",
+        "+91 81297 81624",
+        "WhatsApp: +91 81297 81624",
+        "skyoracochin@gmail.com"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.skyoragroup.com/_next/image?url=%2Fimages%2Fskyora-logo.jpeg&w=1080&q=75",
+      "alt": "Skyora Group of Institutions",
+      "width": 1024,
+      "height": 1024,
+      "localPath": "images/image-0.jpg"
+    }
+  ],
+  "internalLinks": [
+    "/",
+    "/about",
+    "/achievements",
+    "/aviation",
+    "/certifications",
+    "/contact",
+    "/it",
+    "/it/artificial-intelligence",
+    "/it/data-analytics",
+    "/it/data-science",
+    "/it/machine-learning",
+    "/mentorship",
+    "/placements"
+  ],
+  "externalLinks": [
+    "https://github.com/skyora-org",
+    "https://instagram.com/skyorainstitutes",
+    "https://linkedin.com/company/skyora-group"
+  ],
+  "tels": [
+    "+918129781624"
+  ],
+  "mailtos": [
+    "skyoracochin@gmail.com"
+  ],
+  "whatsapps": [
+    "https://wa.me/918129781624?text=Hi%2C%20I%20want%20a%20course%20enquiry"
+  ],
+  "wordCount": 167,
+  "rawText": "SKYORA GROUP OF INSTITUTIONS Home Aviation IT Placements Achievements Mentorship Certifications About Contact BOOK FREE CALL IT WINS RECEIPTS, NOT PROMISES Hackathon podiums, shipped projects, certifications and placement letters — timestamped proof of what our students do. FOLLOW THE WORK ON GITHUB Real projects, hackathon repos & student code from our IT track. NO ACHIEVEMENTS YET The next one is being built — follow the GitHub banner above to watch it happen. SKYORA GROUP OF INSTITUTIONS Careers take flight here. Skyora Group of Institutions — industry-focused Aviation & IT training with mentor-led programs, real projects and placement support. QUICK LINKS Home Aviation IT & Software Placements Achievements Mentorship Certifications About Contact IT PROGRAMS Data Science Artificial Intelligence Machine Learning Data Analytics CONTACT 3rd Floor, Corner Stone Building, near Kadavanthara Metro Station, Pillar No. 783, Kochi, Kerala +91 81297 81624 WhatsApp: +91 81297 81624 skyoracochin@gmail.com © 2026 Skyora Group of Institutions. All rights reserved. We never share your data. Enquiries are used only for admission counselling. ADMIN LOGIN"
+}

@@ -1,0 +1,233 @@
+{
+  "oldUrl": "https://www.skyoragroup.com/certifications",
+  "oldPath": "/certifications",
+  "newRoute": "/certifications",
+  "httpStatus": 200,
+  "title": "Certifications — Aviation Academy & STED Council Certified Courses | Skyora Group of Institutes",
+  "metaDescription": "Certifications Skyora students earn: professional aviation training, STED Council certificates for IT courses and the Skyora institute certificate with project and interview records. Industry-recognised credentials in Kochi, Kerala.",
+  "h1": [
+    "Certifications that employers recognise"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Certifications that employers recognise"
+    },
+    {
+      "level": 2,
+      "text": "THE CERTIFICATES"
+    },
+    {
+      "level": 2,
+      "text": "Aviation Academy Certificate"
+    },
+    {
+      "level": 2,
+      "text": "STED Council Certificate"
+    },
+    {
+      "level": 2,
+      "text": "Skyora Institute Certificate"
+    },
+    {
+      "level": 2,
+      "text": "Earn yours next"
+    },
+    {
+      "level": 3,
+      "text": "Quick Links"
+    },
+    {
+      "level": 3,
+      "text": "IT Programs"
+    },
+    {
+      "level": 3,
+      "text": "Contact"
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "headingLevel": null,
+      "paragraphs": [
+        "Papers that open doors"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Certifications that employers recognise",
+      "headingLevel": 1,
+      "paragraphs": [
+        "Every Skyora program ends with a certificate — from professional aviation training to the STED Council award for IT skills — plus your project portfolio and interview record.",
+        "What you earn"
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "THE CERTIFICATES",
+      "headingLevel": 2,
+      "paragraphs": [
+        "One per department — plus the institute certificate every Skyora student receives."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Aviation Academy Certificate",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Issued bySkyora Aviation Academy",
+        "Aviation Department",
+        "Key highlights"
+      ],
+      "listItems": [
+        "Curriculum aligned with international aviation standards",
+        "Recognised by airlines and airport employers worldwide",
+        "Covers safety, service, DCS and ground operations",
+        "Awarded on completing any Skyora Aviation course"
+      ]
+    },
+    {
+      "heading": "STED Council Certificate",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Issued byScientific & Technical Education Development Council",
+        "IT & Software Department",
+        "Key highlights"
+      ],
+      "listItems": [
+        "Official certificate on successful course completion",
+        "Validates your Data Science / Analytics / Development skills",
+        "Adds government-recognised weight to your resume",
+        "Awarded on completing any Skyora IT & Software course"
+      ]
+    },
+    {
+      "heading": "Skyora Institute Certificate",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Issued bySkyora Group of Institutes",
+        "Aviation + IT & Software",
+        "Key highlights"
+      ],
+      "listItems": [
+        "Issued for every Skyora program — both departments",
+        "Backed by your capstone project and mentor evaluations",
+        "Includes your mock-interview and placement-readiness record",
+        "Trusted by our 40+ hiring partners"
+      ]
+    },
+    {
+      "heading": "Earn yours next",
+      "headingLevel": 2,
+      "paragraphs": [
+        "Pick a course, finish the capstone, walk out with the certificate and the portfolio to back it up.",
+        "Careers take flight here.",
+        "Skyora Group of Institutions — industry-focused Aviation & IT training with mentor-led programs, real projects and placement support."
+      ],
+      "listItems": []
+    },
+    {
+      "heading": "Quick Links",
+      "headingLevel": 3,
+      "paragraphs": [],
+      "listItems": [
+        "Home",
+        "Aviation",
+        "IT & Software",
+        "Placements",
+        "Achievements",
+        "Mentorship",
+        "Certifications",
+        "About",
+        "Contact"
+      ]
+    },
+    {
+      "heading": "IT Programs",
+      "headingLevel": 3,
+      "paragraphs": [],
+      "listItems": [
+        "Data Science",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Analytics"
+      ]
+    },
+    {
+      "heading": "Contact",
+      "headingLevel": 3,
+      "paragraphs": [
+        "© 2026 Skyora Group of Institutions. All rights reserved.",
+        "We never share your data. Enquiries are used only for admission counselling."
+      ],
+      "listItems": [
+        "3rd Floor, Corner Stone Building, near Kadavanthara Metro Station, Pillar No. 783, Kochi, Kerala",
+        "+91 81297 81624",
+        "WhatsApp: +91 81297 81624",
+        "skyoracochin@gmail.com"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.skyoragroup.com/_next/image?url=%2Fimages%2Fskyora-logo.jpeg&w=1080&q=75",
+      "alt": "Skyora Group of Institutions",
+      "width": 1024,
+      "height": 1024,
+      "localPath": "images/image-0.jpg"
+    },
+    {
+      "src": "https://www.skyoragroup.com/_next/image?url=%2Flogo-mark.png&w=640&q=75",
+      "alt": "Aviation Academy Certificate — official certificate mark",
+      "width": 475,
+      "height": 660,
+      "localPath": "images/image-8.jpg"
+    },
+    {
+      "src": "https://www.skyoragroup.com/_next/image?url=%2Fcertifications%2Fsted-council.png&w=640&q=75",
+      "alt": "STED Council Certificate — official certificate mark",
+      "width": 237,
+      "height": 237,
+      "localPath": "images/image-9.jpg"
+    },
+    {
+      "src": "https://www.skyoragroup.com/_next/image?url=%2Flogo-full.png&w=640&q=75",
+      "alt": "Skyora Institute Certificate — official certificate mark",
+      "width": 475,
+      "height": 423,
+      "localPath": "images/image-10.jpg"
+    }
+  ],
+  "internalLinks": [
+    "/",
+    "/about",
+    "/achievements",
+    "/aviation",
+    "/certifications",
+    "/contact",
+    "/it",
+    "/it/artificial-intelligence",
+    "/it/data-analytics",
+    "/it/data-science",
+    "/it/machine-learning",
+    "/mentorship",
+    "/placements"
+  ],
+  "externalLinks": [
+    "https://github.com/skyora-org",
+    "https://instagram.com/skyorainstitutes",
+    "https://linkedin.com/company/skyora-group"
+  ],
+  "tels": [
+    "+918129781624"
+  ],
+  "mailtos": [
+    "skyoracochin@gmail.com"
+  ],
+  "whatsapps": [
+    "https://wa.me/918129781624?text=Hi%2C%20I%20want%20a%20course%20enquiry"
+  ],
+  "wordCount": 337,
+  "rawText": "SKYORA GROUP OF INSTITUTIONS Home Aviation IT Placements Achievements Mentorship Certifications About Contact BOOK FREE CALL PAPERS THAT OPEN DOORS CERTIFICATIONS THAT EMPLOYERS RECOGNISE Every Skyora program ends with a certificate — from professional aviation training to the STED Council award for IT skills — plus your project portfolio and interview record. ISSUED ON COURSE COMPLETION RECOGNISED BY 40+ HIRING PARTNERS WHAT YOU EARN THE CERTIFICATES One per department — plus the institute certificate every Skyora student receives. Aviation Academy Certificate ISSUED BY Skyora Aviation Academy AVIATION DEPARTMENT KEY HIGHLIGHTS Curriculum aligned with international aviation standards Recognised by airlines and airport employers worldwide Covers safety, service, DCS and ground operations Awarded on completing any Skyora Aviation course VIEW AVIATION COURSES STED Council Certificate ISSUED BY Scientific & Technical Education Development Council IT & SOFTWARE DEPARTMENT KEY HIGHLIGHTS Official certificate on successful course completion Validates your Data Science / Analytics / Development skills Adds government-recognised weight to your resume Awarded on completing any Skyora IT & Software course VIEW IT COURSES Skyora Institute Certificate ISSUED BY Skyora Group of Institutes AVIATION + IT & SOFTWARE KEY HIGHLIGHTS Issued for every Skyora program — both departments Backed by your capstone project and mentor evaluations Includes your mock-interview and placement-readiness record Trusted by our 40+ hiring partners VIEW AVIATION COURSES EARN YOURS NEXT Pick a course, finish the capstone, walk out with the certificate and the portfolio to back it up. ENQUIRE NOW WHATSAPP US SKYORA GROUP OF INSTITUTIONS Careers take flight here. Skyora Group of Institutions — industry-focused Aviation & IT training with mentor-led programs, real projects and placement support. QUICK LINKS Home Aviation IT & Software Placements Achievements Mentorship Certifications About Contact IT PROGRAMS Data Science Artificial Intelligence Machine Learning Data Analytics CONTACT 3rd Floor, Corner Stone Building, near Kadavanthara Metro Station, Pillar No. 783, Kochi, Kerala +91 81297 81624 WhatsApp: +91 81297 81624 skyoracochin@gmail.com © 2026 Skyora Group of Institutions. All rights reserved. We never share your data. Enquiries are used only for admission counselling. ADMIN LOGIN"
+}
