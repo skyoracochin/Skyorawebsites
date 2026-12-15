@@ -103,7 +103,9 @@ export default function KochiRoute() {
                 <p className="font-display mt-3 text-[clamp(1.25rem,2vw,1.6rem)] leading-snug font-medium tracking-[-0.015em]">
                   {addressOneLine}
                 </p>
-                <div className={`mt-8 grid gap-6 border-t ${edRule} pt-6 sm:grid-cols-2`}>
+                <div
+                  className={`mt-8 grid grid-cols-1 gap-6 border-t ${edRule} pt-6 sm:grid-cols-2`}
+                >
                   <div>
                     <p className={edKicker}>Phone</p>
                     <a
@@ -160,7 +162,7 @@ export default function KochiRoute() {
               <Reveal as="li" key={c.slug} delay={i * 50}>
                 <Link
                   href={`/courses/${c.slug}`}
-                  className={`group grid gap-2 border-b ${edRule} py-7 sm:grid-cols-[4rem_1fr_auto] sm:items-baseline sm:gap-6`}
+                  className={`group grid grid-cols-1 gap-2 border-b ${edRule} py-7 sm:grid-cols-[4rem_1fr_auto] sm:items-baseline sm:gap-6`}
                 >
                   <span className="font-mono text-sm text-[#777777]">{pad(i + 1)}</span>
                   <span>

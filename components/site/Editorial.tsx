@@ -63,7 +63,7 @@ export function EditorialHero({
         {title}
       </h1>
       <div
-        className={`mt-10 grid gap-6 border-t ${edRule} pt-7 md:grid-cols-[1.1fr_0.9fr] md:gap-16 lg:mt-14`}
+        className={`mt-10 grid grid-cols-1 gap-6 border-t ${edRule} pt-7 md:grid-cols-[1.1fr_0.9fr] md:gap-16 lg:mt-14`}
       >
         <p className="font-display text-[clamp(1.5rem,2.8vw,2.6rem)] leading-[1.05] font-medium tracking-[-0.025em]">
           {statement}

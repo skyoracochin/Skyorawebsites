@@ -178,7 +178,7 @@ export function HomeProgrammes() {
       <ProgrammeRibbon
         header={
           <div
-            className={`${wrap} stack:mb-0 mb-10 grid gap-x-6 gap-y-3 lg:grid-cols-[1.2fr_0.8fr] lg:items-end`}
+            className={`${wrap} stack:mb-0 mb-10 grid grid-cols-1 gap-x-6 gap-y-3 lg:grid-cols-[1.2fr_0.8fr] lg:items-end`}
           >
             <div>
               <p className={kicker}>{scene3.kicker}</p>
@@ -507,7 +507,7 @@ export function HomeMentors() {
           </div>
         </div>
         <StaggerGroup>
-          <ul className={`mt-14 grid border-t ${rule} sm:grid-cols-2 lg:grid-cols-4`}>
+          <ul className={`mt-14 grid grid-cols-1 border-t ${rule} sm:grid-cols-2 lg:grid-cols-4`}>
             {mentors.map((m, i) => (
               <li
                 key={m.name}
@@ -568,7 +568,9 @@ export function HomeFaq() {
   );
   return (
     <section aria-labelledby="faq-title">
-      <div className={`${wrap} grid gap-14 py-28 sm:py-40 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24`}>
+      <div
+        className={`${wrap} grid grid-cols-1 gap-14 py-28 sm:py-40 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24`}
+      >
         <div className="lg:sticky lg:top-28 lg:self-start">
           <p className={kicker}>FAQ</p>
           <RevealLines
