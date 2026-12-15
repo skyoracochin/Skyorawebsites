@@ -49,7 +49,19 @@ const nextConfig: NextConfig = {
   },
 
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // PDFs in /documents are embedded on our own pages (/privacy), which DENY
+      // would block. Same-origin framing only; every other route stays DENY.
+      // Later entries win for the same header key.
+      {
+        source: "/documents/:path*",
+        headers: [
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self'" },
+        ],
+      },
+    ];
   },
 
   /**

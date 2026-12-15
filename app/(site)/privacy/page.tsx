@@ -93,7 +93,7 @@ export default function PrivacyRoute() {
           className={`mt-12 hidden overflow-hidden rounded-2xl border ${edRule} bg-white md:block`}
         >
           <object
-            data={`${PDF}#view=FitH`}
+            data={`${PDF}#view=FitH&navpanes=0`}
             type="application/pdf"
             aria-label="Skyora Student Handbook — Privacy Policy, Rules & Regulations (PDF)"
             className="block h-[85svh] min-h-[40rem] w-full"
