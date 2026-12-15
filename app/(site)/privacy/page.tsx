@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import {
   EditorialHero,
   EditorialPage,
@@ -84,7 +85,18 @@ export default function PrivacyRoute() {
         aria-label="Student Handbook (PDF)"
         className={`${edPx} -mt-6 hidden scroll-mt-24 pb-16 sm:-mt-12 sm:pb-24 pointer-fine:block`}
       >
-        <div className={`overflow-hidden rounded-2xl border ${edRule} bg-white`}>
+        <div className={`relative overflow-hidden rounded-2xl border ${edRule} bg-white`}>
+          {/* The Skyora crest, floating over the page's empty left margin, just
+              under the viewer toolbar. Clicks pass through to the PDF. */}
+          <Image
+            src="/brand/skyora-logo.png"
+            alt=""
+            aria-hidden
+            width={640}
+            height={640}
+            sizes="96px"
+            className="pointer-events-none absolute top-[4.75rem] left-5 z-10 h-16 w-16 drop-shadow-[0_6px_14px_rgba(0,0,0,0.28)] xl:left-7 xl:h-20 xl:w-20"
+          />
           <object
             data={`${PDF}#view=FitH&navpanes=0`}
             type="application/pdf"
